@@ -1,0 +1,4 @@
+:HL["/_next/static/css/a15d3bc072518246.css","style"]
+:HL["/_next/static/css/8d73c2052f4ba4d5.css","style"]
+:HL["/_next/static/css/83c4736af051c0b7.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(cms)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"admin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"projects","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"1","siblings":["edit","new"]},"prefetchHints":4192,"slots":{"children":{"name":"edit","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}}}}}},"staleTime":300,"buildId":"q7bj7FWytANdbzf0540ts"}

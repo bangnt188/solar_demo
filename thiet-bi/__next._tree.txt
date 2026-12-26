@@ -1,0 +1,3 @@
+:HL["/_next/static/css/a15d3bc072518246.css","style"]
+:HL["/_next/static/css/8d73c2052f4ba4d5.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(public)","param":null,"prefetchHints":4128,"slots":{"children":{"name":"thiet-bi","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"q7bj7FWytANdbzf0540ts"}
