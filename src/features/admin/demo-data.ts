@@ -47,12 +47,12 @@ export type DemoEditor = {
 };
 export const statusLabels = { new: "Mới", processing: "Đang xử lý", done: "Hoàn tất", draft: "Nháp", published: "Đang hiển thị", hidden: "Đã ẩn" };
 export const adminNavigation = [
-    { path: "/admin/", label: "Tổng quan", icon: "home" },
-    { path: "/admin/projects/", label: "Dự án", icon: "projects" },
-    { path: "/admin/equipment/", label: "Thiết bị", icon: "equipment" },
-    { path: "/admin/media/", label: "Media", icon: "media" },
-    { path: "/admin/leads/", label: "Khảo sát / Lead", icon: "leads", adminOnly: true },
-    { path: "/admin/editors/", label: "Tài khoản", icon: "users", adminOnly: true },
+    { path: "/admin/", label: "Việc hôm nay", icon: "home", group: "Cần xử lý", tab: "Hôm nay" },
+    { path: "/admin/leads/", label: "Khảo sát / Lead", icon: "leads", adminOnly: true, group: "Cần xử lý", tab: "Khảo sát" },
+    { path: "/admin/projects/", label: "Dự án", icon: "projects", group: "Nội dung", tab: "Dự án" },
+    { path: "/admin/equipment/", label: "Thiết bị", icon: "equipment", group: "Nội dung", tab: "Thiết bị" },
+    { path: "/admin/media/", label: "Media", icon: "media", group: "Nội dung", tab: "Media" },
+    { path: "/admin/editors/", label: "Tài khoản", icon: "users", adminOnly: true, group: "Hệ thống", tab: "Tài khoản" },
 ];
 export const initialLeads: DemoLead[] = [
     { id: 1, name: 'Khách hàng mẫu A', initial: 'KA', area: 'Cần Thơ', type: 'Nhà ở', roof: '120 m²', bill: '2–3 triệu / tháng', phone: 'Số liên hệ mẫu', email: 'demo-a@example.test', status: 'new', date: '2026-10-05', time: '09:40', note: 'Muốn khảo sát mái nhà để lắp hệ thống điện mặt trời. Ưu tiên sử dụng điện vào ban ngày.', comment: '' },
